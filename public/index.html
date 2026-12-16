@@ -10,6 +10,14 @@
     <main>
       <h1>Corner Store</h1>
       <ul id="items"></ul>
+      <form id="discount-form">
+        <label for="discount-code">Discount code</label>
+        <div class="discount-entry">
+          <input id="discount-code" name="discountCode" type="text" autocomplete="off" />
+          <button type="submit">Apply</button>
+        </div>
+        <p id="discount-message" role="status" aria-live="polite"></p>
+      </form>
       <dl id="totals"></dl>
       <button type="button">Place order</button>
     </main>
