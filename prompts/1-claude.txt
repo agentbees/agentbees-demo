@@ -1,0 +1,8 @@
+Add discount codes to the checkout. SAVE10 takes 10% off. The code is in src/cart.js, src/server.js, public/ and test/cart.test.js.
+
+Create these as tasks in your task list, and mark each one done as you finish it:
+1. Discount rules in src/discounts.js, with tests
+2. Apply the code in the total and in POST /api/total
+3. A discount code box on the checkout page that updates the total
+
+My rules: codes ignore upper and lower case, only one code per order, and a wrong code never blocks checkout. It shows "That code isn't valid" and keeps the full price. No new dependencies.

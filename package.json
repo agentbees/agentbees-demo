@@ -1,0 +1,11 @@
+{
+  "name": "corner-store",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A small store checkout",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  }
+}
