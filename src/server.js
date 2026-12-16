@@ -19,8 +19,8 @@ createServer(async (req, res) => {
   const send = (status, type, body) => res.writeHead(status, { "content-type": type }).end(body);
   try {
     if (req.method === "POST" && req.url === "/api/total") {
-      await readJson(req);
-      return send(200, "application/json", JSON.stringify({ items: cart, ...total(cart) }));
+      const body = await readJson(req);
+      return send(200, "application/json", JSON.stringify({ items: cart, ...total(cart, body.discountCode) }));
     }
     const page = pages[req.url];
     if (!page) return send(404, "text/plain", "Not found");
