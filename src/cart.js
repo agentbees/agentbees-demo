@@ -1,3 +1,4 @@
+// cart.js: shopping cart data and helpers for computing subtotal and total.
 // All money is in cents.
 export const cart = [
   { name: "Coffee beans, 1 lb", price: 1800, quantity: 2 },
