@@ -1,3 +1,6 @@
+// Shopping cart data and helpers: the sample cart items plus functions
+// that compute the subtotal and total for a list of line items.
+//
 // All money is in cents.
 export const cart = [
   { name: "Coffee beans, 1 lb", price: 1800, quantity: 2 },
