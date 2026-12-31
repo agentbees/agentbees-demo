@@ -1,3 +1,4 @@
+// test2
 // cart.js: shopping cart data and helpers for computing subtotal and total.
 // All money is in cents.
 export const cart = [
